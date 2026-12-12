@@ -171,3 +171,7 @@ Implement `handleSubmit` to prevent default submission, validate both values, an
 - Use native interactive components and do not rely on color alone.
 - Test the real page, not only isolated components.
 - Accessibility is part of every chapter and feature, not a final decoration.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI Field](https://chakra-ui.com/docs/components/field); [W3C WAI](https://www.w3.org/WAI/)

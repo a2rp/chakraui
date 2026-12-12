@@ -234,3 +234,7 @@ Import `useState`, `Stack`, `Field`, `Input`, `List`, and `Text`. Test an empty 
 - Lift state only when multiple parts need the same source of truth.
 - Derive values rather than storing duplicate state.
 - Use immutable updates for arrays and objects.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI guides](https://chakra-ui.com/docs/get-started/overview)

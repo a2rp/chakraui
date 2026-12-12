@@ -220,3 +220,7 @@ Import `Menu`, `Button`, and `Portal`. Test opening, keyboard movement, selectin
 - Ensure the patterns work with keyboard and touch.
 - Give menu items unique values and clear labels.
 - Choose a dialog for interactions that need more room or sustained focus.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI Dialog](https://chakra-ui.com/docs/components/dialog); [Chakra UI Portal](https://chakra-ui.com/docs/components/portal)

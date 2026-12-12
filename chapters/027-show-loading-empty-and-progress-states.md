@@ -195,3 +195,7 @@ Define `Props` with `loading: boolean`, `error: string | null`, `courses: Course
 - Use progress only when a meaningful amount is known.
 - Empty states should explain the situation and offer a useful next action.
 - Handle zero totals and other edge cases in calculations.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI guides](https://chakra-ui.com/docs/get-started/overview)

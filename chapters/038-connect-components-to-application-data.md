@@ -233,3 +233,7 @@ Add a sample loading state, a sample error state, an empty success state, and a 
 - Validate untrusted response data at runtime.
 - Connect actions to real requests and report their outcome honestly.
 - Pass data and callbacks into reusable components.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI guides](https://chakra-ui.com/docs/get-started/overview)

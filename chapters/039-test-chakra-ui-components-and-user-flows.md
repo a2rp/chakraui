@@ -188,3 +188,7 @@ Import `screen`, `userEvent`, and `renderWithChakra`. Add the project's usual te
 - Render Chakra components under the appropriate provider.
 - Test loading, error, empty, and successful interaction paths where relevant.
 - Keep tests independent and focused on meaningful user behavior.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI migration guide](https://chakra-ui.com/docs/get-started/migration); [React testing](https://react.dev/learn)

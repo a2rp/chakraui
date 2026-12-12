@@ -176,3 +176,7 @@ Render this below the combined provider. Test light, dark, and system preference
 - Make the toggle's accessible label describe the mode it will activate.
 - Check every component state in both light and dark appearances.
 - Use client-only handling for theme-dependent output in server-rendered apps.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI theming](https://chakra-ui.com/docs/theming/overview); [prefers-reduced-motion](https://developer.mozilla.org/docs/Web/CSS/@media/prefers-reduced-motion)

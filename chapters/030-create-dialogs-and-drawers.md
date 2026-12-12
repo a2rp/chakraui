@@ -223,3 +223,7 @@ Import all used Chakra components. Test opening, tabbing through controls, Escap
 - Preserve focus management and keyboard dismissal.
 - Explain destructive outcomes and offer a safe cancellation.
 - Test long content and controls at narrow viewport widths.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI Dialog](https://chakra-ui.com/docs/components/dialog); [Chakra UI Portal](https://chakra-ui.com/docs/components/portal)

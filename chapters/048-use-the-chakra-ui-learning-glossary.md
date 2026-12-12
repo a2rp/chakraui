@@ -222,3 +222,7 @@ The `product` value is a prop. The `Product` type documents the data shape. The 
 - Tokens, recipes, and semantic names help keep styles consistent.
 - Labels, keyboard access, and clear feedback make interactions easier to use.
 - API names can differ between major versions, so match examples to your installed version.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI guides](https://chakra-ui.com/docs/get-started/overview)

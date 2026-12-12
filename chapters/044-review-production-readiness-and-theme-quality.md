@@ -150,3 +150,7 @@ A page is ready when each item passes or has a documented follow-up with an owne
 - Run the configured checks and inspect the production build.
 - Check theme variants in every supported mode.
 - Make unresolved release issues explicit rather than assuming the happy path is enough.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI theming](https://chakra-ui.com/docs/theming/overview); [prefers-reduced-motion](https://developer.mozilla.org/docs/Web/CSS/@media/prefers-reduced-motion)

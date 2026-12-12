@@ -179,3 +179,7 @@ Import `Accordion`. Test expanding and closing items with both keyboard and poin
 - Give accordion items unique values and useful headings.
 - Use links for navigation and disclosure components for showing or hiding content.
 - Keep the component's built-in keyboard behavior and test it.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI guides](https://chakra-ui.com/docs/get-started/overview)

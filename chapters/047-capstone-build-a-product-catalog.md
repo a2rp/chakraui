@@ -225,3 +225,7 @@ Add `sortOrder` state and a labeled native select. Render `sortedProducts`. Copy
 - Keep selection ownership in the parent and avoid duplicate items.
 - Provide a helpful empty state and a way to reset filters.
 - Test filtering, adding, accessibility, and responsive behavior.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI guides](https://chakra-ui.com/docs/get-started/overview)

@@ -215,3 +215,7 @@ Define a `CourseGrid` that maps stable course IDs to cards. Test fewer than 10 i
 - Use meaningful labels and identify the current location or step.
 - Validate required steps before allowing a user to continue.
 - Check page-size boundaries and final-page behavior.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI guides](https://chakra-ui.com/docs/get-started/overview)

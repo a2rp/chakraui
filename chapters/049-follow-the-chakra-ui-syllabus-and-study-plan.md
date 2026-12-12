@@ -285,3 +285,7 @@ Component APIs can differ between major Chakra UI versions. Use the checkbox com
 Choose a small interface you use every day and rebuild one part of it. Start with a clear data model and semantic structure. Add layout and responsive behavior. Then add interactions, feedback, accessibility checks, and tests. Keep the scope small enough to finish, and revisit the chapters that help solve the next concrete problem.
 
 The goal is not to use every component. The goal is to choose a simple, understandable component structure that supports the task and works for the people using it.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI guides](https://chakra-ui.com/docs/get-started/overview)

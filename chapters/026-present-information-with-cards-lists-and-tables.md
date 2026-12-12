@@ -210,3 +210,7 @@ Import `Table` from Chakra UI. Add more courses as objects with unique IDs. Veri
 - Give tables meaningful headings and a caption.
 - Use stable keys for repeated data.
 - Plan a readable small-screen experience for wide tables.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI Field](https://chakra-ui.com/docs/components/field); [W3C WAI](https://www.w3.org/WAI/)

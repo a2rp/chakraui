@@ -168,3 +168,7 @@ Then update the provider to use the system `value` and test the button's colors.
 - Compound components require structural updates, not just import changes.
 - Verify styles, tokens, interactions, and accessibility after compilation.
 - Search shared wrappers and recipes for older API usage.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI migration guide](https://chakra-ui.com/docs/get-started/migration); [React testing](https://react.dev/learn)

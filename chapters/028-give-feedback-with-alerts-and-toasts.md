@@ -165,3 +165,7 @@ Connect it to `<Button onClick={handleSave}>Save settings</Button>`. Render the 
 - Show success only after success and provide actionable failure feedback.
 - Use text as well as color or icons.
 - Render one shared toaster and do not hide important information in transient messages.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI guides](https://chakra-ui.com/docs/get-started/overview)

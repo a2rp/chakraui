@@ -153,3 +153,7 @@ One likely fix for a card inside a grid is `minW="0"`, flexible width, and a sin
 - Debug one variable at a time using small examples.
 - Inspect actual layout constraints, breakpoints, and stacking contexts.
 - Fix source configuration instead of hiding symptoms with broad overrides.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI guides](https://chakra-ui.com/docs/get-started/overview)

@@ -147,3 +147,7 @@ Inspect it in normal and reduced-motion settings. Confirm that its content and i
 - Respect the reduced-motion preference for nonessential animation.
 - Preserve static feedback when motion is disabled.
 - Test animated components at real interaction speeds and with motion reduction enabled.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI theming](https://chakra-ui.com/docs/theming/overview); [prefers-reduced-motion](https://developer.mozilla.org/docs/Web/CSS/@media/prefers-reduced-motion)

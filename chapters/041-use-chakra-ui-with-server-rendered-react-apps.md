@@ -166,3 +166,7 @@ Create a server-rendered page that loads course data and a small client componen
 - Put providers at the right application boundary and use the same system consistently.
 - Use responsive CSS and stable initial output to avoid hydration mismatch.
 - Keep secrets and server-only logic on the server.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI Next.js guide](https://chakra-ui.com/docs/get-started/frameworks/next-app)

@@ -176,3 +176,7 @@ Compare behavior before and after on a realistic dataset. Confirm that the depen
 - Memoize expensive work only when it improves measured behavior.
 - Use paging or virtualization for genuinely large collections.
 - Optimize images and prevent layout shift while preserving accessibility.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI Field](https://chakra-ui.com/docs/components/field); [W3C WAI](https://www.w3.org/WAI/)

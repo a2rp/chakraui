@@ -149,3 +149,7 @@ If your tooltip setup supports a portalled positioner, compose it using the proj
 - Use component overlay behavior and meaningful layer tokens.
 - Test overlays in scroll containers, near viewport edges, and when nested.
 - Avoid arbitrary layer values before diagnosing the actual constraint.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI Dialog](https://chakra-ui.com/docs/components/dialog); [Chakra UI Portal](https://chakra-ui.com/docs/components/portal)

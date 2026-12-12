@@ -213,3 +213,7 @@ Render a labeled `Input`, then map `filtered` in the table. If `filtered.length 
 - Use stable record keys and descriptive status text.
 - Replace static examples with explicit loading, error, empty, and success states.
 - Keep each dashboard action connected to a real destination or behavior.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI guides](https://chakra-ui.com/docs/get-started/overview)

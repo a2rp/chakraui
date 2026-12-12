@@ -238,3 +238,7 @@ Render `Field.ErrorText` under that input when the error exists. Test matching a
 - Checkboxes should have clear labels and explicit state.
 - Client-side checks improve usability but do not create accounts or replace server validation.
 - Test keyboard flow and narrow-screen layout before considering the form complete.
+
+## References
+
+- [Chakra UI component docs](https://chakra-ui.com/docs/components); [Chakra UI Field](https://chakra-ui.com/docs/components/field); [W3C WAI](https://www.w3.org/WAI/)
