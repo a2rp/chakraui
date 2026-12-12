@@ -210,3 +210,7 @@ Check the heading order, mobile size, paragraph width, and tip contrast. The sty
 - Use color and weight as supporting cues, not substitutes for meaning.
 - Let long important text wrap instead of truncating it.
 - Adjust typography responsively when it improves readability.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

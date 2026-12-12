@@ -262,3 +262,7 @@ Try both variants. Confirm that the text explains the status and the background 
 - Use a regular recipe for one root and a slot recipe for multiple coordinated parts.
 - Keep variants understandable, limited, and typed.
 - Regenerate theme types when the project configuration changes.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

@@ -244,3 +244,7 @@ Provide both a number input and slider for a 5 to 120 minute study duration, in 
 - Keep related controls synchronized through one state value.
 - Test keyboard interaction and empty or boundary values.
 - Validate important values when submitting data.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI Field](https://chakra-ui.com/docs/components/field); [Chakra UI Input](https://chakra-ui.com/docs/components/input)

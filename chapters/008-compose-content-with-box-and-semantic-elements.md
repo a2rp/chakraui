@@ -232,3 +232,7 @@ Check that the page has a single `h1`, a section-level `h2`, a main region, and 
 - Use real buttons and links for actions and navigation.
 - Headings and landmarks create a structure that people and tools can navigate.
 - Avoid adding semantic roles to elements when a native element already provides the behavior.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

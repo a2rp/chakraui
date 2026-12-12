@@ -275,3 +275,7 @@ Then wrap the app in `Provider` inside `main.tsx`. Run `npm run dev`, check that
 - Put one provider above the application so nested components share the Chakra system.
 - A small provider wrapper gives you one place to add shared configuration later.
 - Verify the browser rendering and the production build before proceeding.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

@@ -253,3 +253,7 @@ Test a narrow viewport. The toolbar should become a column and keep both buttons
 - `Flex` gives direct control over direction, alignment, wrapping, and flexible sizing.
 - Use `gap` for space between children.
 - Make narrow screens work first, then adjust direction and alignment for larger screens.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

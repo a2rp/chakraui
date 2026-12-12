@@ -431,3 +431,7 @@ The `Lesson` type keeps every item consistent. The union limits status values to
 - `package.json` records scripts and packages.
 - TypeScript describes values and component props so mistakes can be found early.
 - Run the starter app before installing additional libraries, then add and verify one layer at a time.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

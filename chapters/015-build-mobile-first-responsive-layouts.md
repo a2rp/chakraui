@@ -189,3 +189,7 @@ Build a responsive page with a heading, action button, and four topic cards. Sta
 - Avoid fixed widths and inspect long text and large media.
 - Keep content order logical and essential actions visible.
 - Test several viewport widths, including widths between breakpoints.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

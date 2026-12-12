@@ -316,3 +316,7 @@ Check that the card fills a narrow container without overflowing, stays limited 
 - Responsive style props adapt a component at selected breakpoints.
 - Props and state can determine styles, keeping appearance connected to meaning.
 - Reuse a component when the same content structure and styling appear repeatedly.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI theming](https://chakra-ui.com/docs/theming/overview); [Chakra UI tokens](https://chakra-ui.com/docs/theming/tokens)

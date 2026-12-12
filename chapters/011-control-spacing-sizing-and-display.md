@@ -225,3 +225,7 @@ Inspect it at narrow and wide widths. The content should not force horizontal sc
 - Combine full width with a maximum width for flexible containers.
 - Responsive dimensions adapt a component to available space.
 - Hide essential content only when there is a clear accessible alternative.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

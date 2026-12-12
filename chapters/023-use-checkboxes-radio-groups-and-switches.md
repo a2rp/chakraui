@@ -262,3 +262,7 @@ Import `useState`, `Stack`, `Field`, `RadioGroup`, `Switch`, and `Text`. Add sta
 - Switches represent on/off settings.
 - Every control needs a clear label and correct state handling.
 - Use typed controlled values when the rest of the interface depends on a choice.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

@@ -211,3 +211,7 @@ Place the component inside a form and confirm that only the intended submit cont
 - Give icon-only buttons accessible names.
 - Set form button types explicitly.
 - Connect visual state to real interaction state.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI Button](https://chakra-ui.com/docs/components/button)

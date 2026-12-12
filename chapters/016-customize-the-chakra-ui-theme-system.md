@@ -265,3 +265,7 @@ Run the app and build. If the custom token type is not yet recognized, update th
 - Define token values using the expected value object.
 - Semantic tokens describe roles and can support different color modes.
 - Verify the rendered result and TypeScript types after customizing configuration.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI theming](https://chakra-ui.com/docs/theming/overview); [Chakra UI tokens](https://chakra-ui.com/docs/theming/tokens)

@@ -211,3 +211,7 @@ Create fields for learner name and course title. Require both, preserve values, 
 - Preserve entered values when a form has errors.
 - The server must enforce important rules independently of the browser.
 
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI Field](https://chakra-ui.com/docs/components/field); [Chakra UI Input](https://chakra-ui.com/docs/components/input)

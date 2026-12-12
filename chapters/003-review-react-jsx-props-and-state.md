@@ -549,3 +549,7 @@ The state value is the current number of pages. The functional updater uses the 
 3. What should you call to update state? **Answer:** The setter returned by `useState`.
 4. Why does a list item need a key? **Answer:** So React can identify that item consistently when the list changes.
 5. In Chakra UI, where will these React ideas be used? **Answer:** Chakra components are rendered in JSX, receive props, and can respond to state and event handlers just like other React components.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

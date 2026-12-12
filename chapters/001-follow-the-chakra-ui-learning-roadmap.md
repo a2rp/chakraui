@@ -155,3 +155,7 @@ Next: Set up the Chakra provider
 - This course uses Chakra UI v3 examples, so confirm the major version in your project.
 - Practice by predicting a change, trying it, and checking the result.
 - Responsive behavior, semantic elements, keyboard use, and clear labels are part of a finished interface.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

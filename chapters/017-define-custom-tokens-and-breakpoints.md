@@ -238,3 +238,7 @@ Pass `system` to the provider, update generated typings if required, and verify 
 - Breakpoints should respond to content needs.
 - Use the right token category for each style prop.
 - Regenerate TypeScript types after changing theme definitions when the project requires it.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI theming](https://chakra-ui.com/docs/theming/overview); [Chakra UI tokens](https://chakra-ui.com/docs/theming/tokens)

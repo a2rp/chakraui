@@ -196,3 +196,7 @@ Import `Box` and `Text` from Chakra UI. The status text carries the meaning, and
 - Pair colors with text or another cue so color is never the only signal.
 - Semantic tokens express roles and can adapt to theme choices.
 - Keep the palette restrained so important actions remain noticeable.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI theming](https://chakra-ui.com/docs/theming/overview); [Chakra UI tokens](https://chakra-ui.com/docs/theming/tokens)

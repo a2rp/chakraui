@@ -171,3 +171,7 @@ For `lesson` above, the card shows **Build your first card**, **15 minutes**, an
 - Children are content placed between a component's opening and closing tags.
 - Compose small, semantic components to build larger interfaces.
 - Keep shared state in the nearest parent that needs to coordinate it.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

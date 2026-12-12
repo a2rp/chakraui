@@ -296,3 +296,7 @@ Build a responsive lesson page with a title, a three-item objective list, a prac
 - Use `Stack` to organize a simple vertical page and `gap` to space its children.
 - Use responsive values with a small-screen default.
 - Turn repeated content into data and give each rendered item a stable key.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

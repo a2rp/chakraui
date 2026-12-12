@@ -237,3 +237,7 @@ Define `courses` as objects with unique IDs, titles, and details. Check the page
 - `SimpleGrid` is convenient for equal repeated columns.
 - Responsive columns keep cards usable on smaller screens.
 - Use `Flex` or `Stack` when a one-dimensional layout expresses the design more clearly.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

@@ -220,3 +220,7 @@ Import `Stack`, `Field`, `Input`, `Textarea`, and `Button`. Test empty required 
 - Controlled inputs connect React state to the current value.
 - Form fields need names for form submission.
 - Validate important data on the server, even when the browser also checks it.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI Field](https://chakra-ui.com/docs/components/field); [Chakra UI Input](https://chakra-ui.com/docs/components/input)

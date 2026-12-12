@@ -219,3 +219,7 @@ Check that the row wraps or adapts gracefully on a narrow screen, the fallback i
 - Badges carry short labels for category or status.
 - Keep icon, image, and badge meaning accessible and consistent.
 - Use text as well as color to communicate important state.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

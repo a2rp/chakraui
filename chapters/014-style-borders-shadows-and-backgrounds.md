@@ -220,3 +220,7 @@ Use a keyboard to reach the button and check that its focus is visible. Inspect 
 - Foreground and background colors must remain readable together.
 - Background images are decorative unless their meaning is also provided accessibly.
 - Interactive controls must keep visible keyboard focus.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)

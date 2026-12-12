@@ -192,3 +192,7 @@ Import `Flex`, `Box`, `Heading`, `Text`, `Button`, and `Stack`. Pass an array of
 - Callbacks pass user actions from a child to its owner.
 - Use stable keys for data-driven lists.
 - Prefer a focused component interface over many unrelated options.
+
+## References
+
+- [Chakra UI documentation](https://chakra-ui.com/docs/get-started/overview); [Chakra UI component documentation](https://chakra-ui.com/docs/components)
