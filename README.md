@@ -1,20 +1,13 @@
-# Chakra UI
+# Chakra UI Notes
 
-A single home for Chakra UI learning notes and hands-on projects. The repository keeps the topic guide and its practical examples together.
+![Chakra UI Notes overview](screenshot.png)
 
-## Repository map
+Beginner-friendly Chakra UI learning notes with 49 chapters and practical React examples. The lessons cover setup, accessible components, styling, themes, forms, responsive interfaces, testing, and application patterns.
 
-- [notes/README.md](notes/README.md) contains the learning path and 49 topic chapters.
-- [projects/README.md](projects/README.md) contains 15 learning and application projects, with source code, screenshots, setup notes, and a stable production URL for every project.
+## How to use these notes
 
-## Learning notes
+Start with the [lesson guide](lessons/README.md) and follow the chapters in order. Try each example in a React app using the Chakra UI version named in the lesson.
 
-Start with the [notes/README.md](notes/README.md). It links the chapters in order and explains the topics with practical examples.
+## License
 
-## Projects
-
-Open the [projects/README.md](projects/README.md) to browse all 15 projects. Each application has its own README with setup steps and project details. Open a project folder under projects/ and follow that README to run it.
-
-## Repository
-
-[github.com/a2rp/chakraui](https://github.com/a2rp/chakraui)
+This repository is available under the MIT License. See [LICENSE](LICENSE).
